@@ -1,0 +1,4 @@
+0 fist
+1 open hand
+2 point
+3 thoumbs-up
